@@ -292,7 +292,7 @@ invert_scroll = false                       # Invert scroll direction (for tools
 "Shift+G" = "action go_bottom"
 "u" = "action page_up"
 "PageUp" = "action page_up"
-"d" = "action page_down"
+"f" = "action page_down"
 "PageDown" = "action page_down"
 "Space" = ["action left_click"]
 "Shift+Space" = ["action right_click"]
@@ -304,10 +304,10 @@ invert_scroll = false                       # Invert scroll direction (for tools
 "Down" = "action move_mouse_relative --dx=0 --dy=4"
 "Left" = "action move_mouse_relative --dx=-4 --dy=0"
 "Right" = "action move_mouse_relative --dx=4 --dy=0"
-"Shift+Up" = "action move_mouse_relative --dx=0 --dy=-40"
-"Shift+Down" = "action move_mouse_relative --dx=0 --dy=40"
-"Shift+Left" = "action move_mouse_relative --dx=-40 --dy=0"
-"Shift+Right" = "action move_mouse_relative --dx=40 --dy=0"
+"w" = "action move_mouse_relative --dx=0 --dy=-40"
+"s" = "action move_mouse_relative --dx=0 --dy=40"
+"a" = "action move_mouse_relative --dx=-40 --dy=0"
+"d" = "action move_mouse_relative --dx=40 --dy=0"
 "z" = "hints"
 
 # Mode indicator
